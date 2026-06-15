@@ -1,0 +1,104 @@
+{
+  "urls": [
+    {
+      "id": "9ssn4jupt",
+      "originalUrl": "https://mail.google.com/mail/u/0/?tab=rm&ogbl#inbox/FMfcgzQgMVZLKZpqXNZBsgLCZPrDbChL",
+      "shortCode": "ZWqhED",
+      "title": "Gmail",
+      "createdAt": "2026-06-15T15:12:04.014Z"
+    },
+    {
+      "id": "12uqwlnmq",
+      "originalUrl": "https://mail.google.com/mail/u/0/?tab=rm&ogbl#inbox/FMfcgzQgMVZLKZpqXNZBsgLCZPrDbChL",
+      "shortCode": "Melstaemail",
+      "title": "Gmail",
+      "createdAt": "2026-06-15T15:14:09.694Z"
+    },
+    {
+      "id": "2hbza09gj",
+      "originalUrl": "http://localhost:3000/Melstaemail",
+      "shortCode": "aprMYE",
+      "title": "localhost",
+      "createdAt": "2026-06-15T15:17:48.891Z"
+    },
+    {
+      "id": "ewtz9g3dd",
+      "originalUrl": "https://mail.google.com/mail/u/0/?tab=rm&ogbl#inbox/FMfcgzQgMVZLKZpqXNZBsgLCZPrDbChL",
+      "shortCode": "h6Sb3X",
+      "title": "Gmail",
+      "createdAt": "2026-06-15T15:18:37.020Z"
+    },
+    {
+      "id": "0nefqw4ss",
+      "originalUrl": "https://google.com",
+      "shortCode": "google",
+      "title": "Google",
+      "createdAt": "2026-06-15T15:20:10.904Z"
+    },
+    {
+      "id": "q375hdly4",
+      "originalUrl": "https://mail.google.com/mail/u/0/?tab=rm&ogbl#inbox/FMfcgzQgMVZLKZpqXNZBsgLCZPrDbChL",
+      "shortCode": "baGy75",
+      "title": "Gmail",
+      "createdAt": "2026-06-15T15:24:40.701Z"
+    },
+    {
+      "id": "zyp87xt3l",
+      "originalUrl": "https://www.youtube.com/",
+      "shortCode": "9xD45h",
+      "title": "YouTube",
+      "createdAt": "2026-06-15T15:26:31.327Z"
+    }
+  ],
+  "clicks": [
+    {
+      "id": "c4p9flvr7",
+      "urlId": "9ssn4jupt",
+      "timestamp": "2026-06-15T15:12:28.918Z",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+      "ip": "::1"
+    },
+    {
+      "id": "5al7oi1ch",
+      "urlId": "12uqwlnmq",
+      "timestamp": "2026-06-15T15:14:16.139Z",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+      "ip": "::1"
+    },
+    {
+      "id": "d18cdze7n",
+      "urlId": "12uqwlnmq",
+      "timestamp": "2026-06-15T15:17:45.845Z",
+      "userAgent": "node",
+      "ip": "::1"
+    },
+    {
+      "id": "lg9ftvj7u",
+      "urlId": "0nefqw4ss",
+      "timestamp": "2026-06-15T15:20:50.305Z",
+      "userAgent": "node",
+      "ip": "::1"
+    },
+    {
+      "id": "vdnounzbq",
+      "urlId": "q375hdly4",
+      "timestamp": "2026-06-15T15:25:02.988Z",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+      "ip": "::1"
+    },
+    {
+      "id": "pnnm1vccs",
+      "urlId": "zyp87xt3l",
+      "timestamp": "2026-06-15T15:26:38.950Z",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+      "ip": "::1"
+    },
+    {
+      "id": "yhixirhzm",
+      "urlId": "zyp87xt3l",
+      "timestamp":   "2026-06-15T15:28:01.196Z",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+      "ip": "::1"
+    }
+  ]
+}
